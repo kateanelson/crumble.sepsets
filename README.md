@@ -1,6 +1,6 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
-
+[Fork of crumble package to allow for a different covariate adjustment set in the treatment model - to update]
 > crumble (verb): break or fall apart into small fragments
 
 # crumble.sepsets
